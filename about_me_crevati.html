@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@_crevati</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入簡潔無襯線字體：Inter, Noto Sans TC, Noto Sans KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans TC"', '"Noto Sans KR"', 'sans-serif'],
+                    },
+                    colors: {
+                        purewhite: '#FFFFFF',
+                        offwhite: '#FAFAFA',
+                        lightgray: '#F4F4F5',
+                        midgray: '#E4E4E7',
+                        mutedgray: '#71717A',
+                        darkgray: '#3F3F46',
+                        charcoal: '#27272A',
+                        nearblack: '#18181B',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.45s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(6px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-purewhite text-charcoal font-sans antialiased selection:bg-lightgray selection:text-nearblack overflow-x-hidden">
+
+    <!-- 主內容單欄容器 (Carrd 極簡純白灰階風格，最大寬度 540px) -->
+    <main id="top" class="max-w-[540px] mx-auto px-5 py-12 sm:py-16 space-y-10 animate-fade-in">
+
+        <!-- 1. 頁首區塊（無頭像，僅純文字） -->
+        <header class="flex flex-col items-center text-center space-y-4">
+            <div class="flex items-center justify-center gap-3">
+                <span class="h-px w-8 bg-midgray"></span>
+                <span class="text-xs sm:text-sm font-medium tracking-wider text-mutedgray">About me ^~^</span>
+                <span class="h-px w-8 bg-midgray"></span>
+            </div>
+
+            <div class="space-y-1.5">
+                <h1 class="text-xl sm:text-2xl font-semibold text-nearblack tracking-tight">c</h1>
+                <div>
+                    <a 
+                        href="https://www.instagram.com/_crevati/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="text-xs sm:text-sm text-mutedgray hover:text-nearblack underline underline-offset-4 decoration-midgray hover:decoration-nearblack transition"
+                    >
+                        @_crevati
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- 分隔線 -->
+        <hr class="border-midgray">
+
+        <!-- 2. 主發 Hearts2Hearts 區塊 -->
+        <section id="main-stan" class="space-y-4">
+            <div class="flex items-baseline justify-between">
+                <h2 class="text-sm sm:text-base font-semibold text-nearblack tracking-wide">主發 Hearts2Hearts</h2>
+                <span class="text-xs text-mutedgray">OT8</span>
+            </div>
+
+            <div class="bg-offwhite border border-midgray rounded-xl p-4 sm:p-5 space-y-2.5 text-xs sm:text-sm text-charcoal leading-relaxed">
+                <p>
+                    擔<span class="font-semibold text-nearblack">유나</span>但真的八個人都愛 &lt;3
+                </p>
+                <p class="text-darkgray">
+                    但本人是一個很嚴重的cp粉，所以大部分都在瘋<span class="font-medium text-nearblack">냐、람、쥬、얀</span>四個人… （嗑cp嗑成四本命的感覺@@）
+                </p>
+                <p class="text-darkgray">
+                    沒有雷的組合，只要不是cp向都喜歡
+                </p>
+            </div>
+
+            <!-- CP 與 CB 標籤列 -->
+            <div class="grid grid-cols-1 gap-2.5">
+                <div class="border border-midgray rounded-xl px-4 py-3 flex items-center justify-between gap-2 bg-purewhite">
+                    <span class="text-xs text-mutedgray font-medium">CP</span>
+                    <span class="text-xs sm:text-sm font-medium text-nearblack">냐람 / 쥬얀닺</span>
+                </div>
+
+                <div class="border border-midgray rounded-xl px-4 py-3 flex items-center justify-between gap-2 bg-purewhite">
+                    <span class="text-xs text-mutedgray font-medium">CB</span>
+                    <span class="text-xs sm:text-sm font-medium text-nearblack">숭숭즈 (🫳🏻)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-midgray">
+
+        <!-- 3. 興趣與日常卡片區（標題僅放單一 emoji，不加其他文字） -->
+        <section id="media-reading-music" class="space-y-3">
+            <!-- 卡片 1：🎬 -->
+            <div class="bg-purewhite border border-midgray rounded-xl p-4 sm:p-5 space-y-2 hover:border-zinc-300 transition">
+                <div class="text-sm leading-none">🎬</div>
+                <p class="text-xs sm:text-sm text-darkgray leading-relaxed">
+                    創帳號是為了發剪的片才創的，所以偶爾會發一些ㅎㅎ （剪得沒很好就是了）
+                </p>
+            </div>
+
+            <!-- 卡片 2：📖 -->
+            <div class="bg-purewhite border border-midgray rounded-xl p-4 sm:p-5 space-y-3 hover:border-zinc-300 transition">
+                <div class="text-sm leading-none">📖</div>
+                <div class="space-y-2 text-xs sm:text-sm text-darkgray leading-relaxed">
+                    <p>超級喜歡看小說！尤其是推理！！！（超級突然TMI)</p>
+                    <p>追星也會一直泡在破塔裡ㅎㅎ 真的真的看超多...！！（一路從把網頁丟到papago翻譯到現在自動翻譯ㅠㅠ)</p>
+                </div>
+                <div class="bg-offwhite border border-midgray rounded-lg p-3 text-xs sm:text-sm text-charcoal leading-relaxed">
+                    H2H最喜歡的的無庸置疑還是<span class="font-medium text-nearblack">《법대로 사랑하라》</span>、<span class="font-medium text-nearblack">《상태 이상에 따른 정상화 작동》</span>
+                </div>
+            </div>
+
+            <!-- 卡片 3：🎵 Apple Music Playlist -->
+            <div class="bg-purewhite border border-midgray rounded-xl p-4 sm:p-5 space-y-3 hover:border-zinc-300 transition">
+                <div class="text-sm leading-none">🎵</div>
+                <div class="border border-midgray rounded-lg divide-y divide-midgray bg-offwhite/60 overflow-hidden">
+                    <a 
+                        href="https://music.apple.com/search?term=ADDICT+Sik-K" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="group px-3.5 py-2.5 flex items-center justify-between gap-3 hover:bg-lightgray transition"
+                    >
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="text-[11px] font-mono text-mutedgray group-hover:text-nearblack transition">01</span>
+                            <div class="text-xs sm:text-sm truncate">
+                                <span class="font-medium text-nearblack">ADDICT</span>
+                                <span class="text-mutedgray"> - Sik-K</span>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-mutedgray group-hover:text-nearblack shrink-0 transition flex items-center gap-1">
+                            <span>Apple Music</span>
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a 
+                        href="https://music.apple.com/search?term=DESERVED+ONE+PACT" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="group px-3.5 py-2.5 flex items-center justify-between gap-3 hover:bg-lightgray transition"
+                    >
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="text-[11px] font-mono text-mutedgray group-hover:text-nearblack transition">02</span>
+                            <div class="text-xs sm:text-sm truncate">
+                                <span class="font-medium text-nearblack">DESERVED</span>
+                                <span class="text-mutedgray"> - ONE PACT</span>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-mutedgray group-hover:text-nearblack shrink-0 transition flex items-center gap-1">
+                            <span>Apple Music</span>
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a 
+                        href="https://music.apple.com/search?term=Stupid+Brain+P1Harmony" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="group px-3.5 py-2.5 flex items-center justify-between gap-3 hover:bg-lightgray transition"
+                    >
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="text-[11px] font-mono text-mutedgray group-hover:text-nearblack transition">03</span>
+                            <div class="text-xs sm:text-sm truncate">
+                                <span class="font-medium text-nearblack">Stupid Brain</span>
+                                <span class="text-mutedgray"> - P1Harmony</span>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-mutedgray group-hover:text-nearblack shrink-0 transition flex items-center gap-1">
+                            <span>Apple Music</span>
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a 
+                        href="https://music.apple.com/search?term=UNDERDOGS+KiiiKiii" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="group px-3.5 py-2.5 flex items-center justify-between gap-3 hover:bg-lightgray transition"
+                    >
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="text-[11px] font-mono text-mutedgray group-hover:text-nearblack transition">04</span>
+                            <div class="text-xs sm:text-sm truncate">
+                                <span class="font-medium text-nearblack">UNDERDOGS</span>
+                                <span class="text-mutedgray"> - KiiiKiii</span>
+                            </div>
+                        </div>
+                        <span class="text-[11px] text-mutedgray group-hover:text-nearblack shrink-0 transition flex items-center gap-1">
+                            <span>Apple Music</span>
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-midgray">
+
+        <!-- 4. 其他喜歡的區塊（直接列出全部 9 組，無篩選按鈕、無「全部」字樣） -->
+        <section id="other-groups" class="space-y-4">
+            <h2 class="text-sm sm:text-base font-semibold text-nearblack tracking-wide">其他喜歡的 ૮◍･⩊- ᠔</h2>
+
+            <div class="border border-midgray rounded-xl divide-y divide-midgray bg-purewhite overflow-hidden">
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">MHDHH</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>민지</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">빵사즈 / 사탕즈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">NMIXX</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>지우</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">쮸솔 / 아오즈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">IZ*ONE</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>예나</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">옌쌈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">MEOVV</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>나린</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">먀가린즈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">fromis_9</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>나경/서연</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">OT9</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">KiiiKiii</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>이솔</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">RESCENE</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>리브</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">메리즈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">tripleS</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>지우</span>
+                        <span class="text-midgray">|</span>
+                        <span class="text-mutedgray">찐친즈</span>
+                    </div>
+                </div>
+
+                <div class="px-4 py-3 flex items-center justify-between gap-2 text-xs sm:text-sm hover:bg-offwhite transition">
+                    <span class="font-medium text-nearblack">SAY MY NAME</span>
+                    <div class="flex items-center gap-2 text-darkgray">
+                        <span>도희</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-midgray">
+
+        <!-- 5. 關注須知與地雷區塊（不加「回關標準」標題） -->
+        <section id="rules" class="space-y-3 text-xs sm:text-sm leading-relaxed">
+            <div class="bg-offwhite border border-midgray rounded-xl p-4 sm:p-5">
+                <p class="text-charcoal">
+                    關注會看一下主頁再決定要不要回關ㅠㅠ 看到有在追雷的團的就不會回關了⋯⋯
+                </p>
+            </div>
+
+            <div class="bg-offwhite border border-midgray rounded-xl p-4 sm:p-5">
+                <p class="text-charcoal">
+                    其他地雷：淫追、辱女髒話、不尊重女性、種族歧視、拿疾病開玩笑，有看到會直接移粉。主打一個眼不見為淨。
+                </p>
+            </div>
+        </section>
+
+        <!-- 分隔線 -->
+        <hr class="border-midgray">
+
+        <!-- 6. 認識邀請與 Instagram 連結卡片 -->
+        <section id="connect">
+            <div class="bg-offwhite border border-midgray rounded-xl p-4 sm:p-5 space-y-4">
+                <p class="text-xs sm:text-sm text-darkgray leading-relaxed">
+                    （其實一直很想認識人ㅠㅠ 超級害羞又不敢亂留言.. 私訊也消失了；；如果真的有人想認識我的話可以追Instagram 沒有意外都會同意申請…）
+                </p>
+                <div>
+                    <a 
+                        href="https://www.instagram.com/_crevati/" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center justify-between w-full sm:w-auto gap-3 px-4 py-2.5 rounded-lg bg-purewhite border border-midgray hover:border-charcoal hover:bg-lightgray text-xs sm:text-sm font-medium text-nearblack transition"
+                    >
+                        <span>Instagram (@_crevati)</span>
+                        <svg class="w-3.5 h-3.5 text-mutedgray" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 頁尾 -->
+        <footer class="pt-2 pb-8 text-center">
+            <a 
+                href="https://www.instagram.com/_crevati/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="text-xs text-mutedgray hover:text-nearblack transition"
+            >
+                @_crevati
+            </a>
+        </footer>
+
+    </main>
+</body>
+</html>
